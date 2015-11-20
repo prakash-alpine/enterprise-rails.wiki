@@ -22,6 +22,9 @@ Refer to: https://docs.mongodb.org/manual/tutorial/install-mongodb-on-os-x/
 >     export IMAGEMAGICK_HOME=/usr/local/Cellar/imagemagick/6.9.2-6/bin
 >     export PATH=$PATH:$IMAGEMAGICK_HOME/bin
 
+- Check to make sure Imagemagick is installed correctly
+
+>    $ which convert
    
 
 
