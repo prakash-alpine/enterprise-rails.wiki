@@ -39,7 +39,9 @@ Refer to: https://docs.mongodb.org/manual/tutorial/install-mongodb-on-os-x/
 * Install locomotiveCMS Engine (locally) 
 
 >    See http://doc.locomotivecms.com/get-started/install-engine-locally#mac
+
 >    Note: LocomotiveCMS is not yet supported on Rails 4.x. You will need to install Rails 3.2.19 
+
 >    See: https://github.com/locomotivecms/engine/issues/746
 
 
