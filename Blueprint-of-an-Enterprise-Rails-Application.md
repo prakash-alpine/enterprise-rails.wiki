@@ -26,7 +26,7 @@ Refer to: https://docs.mongodb.org/manual/tutorial/install-mongodb-on-os-x/
 
 >    which convert -v
 >    Version: ImageMagick 6.9.2-6 Q16 x86_64 2015-11-15 http://www.imagemagick.org
->    Copyright: Copyright (C) 1999-2015 ImageMagick Studio LLC
+>    Copyright: Copyright (C) 1999-2015 ImageMagick Studio LL
 >    License: http://www.imagemagick.org/script/license.php
 >    Features: Cipher DPC Modules 
 >    Delegates (built-in): bzlib freetype jng jpeg ltdl lzma png tiff xml zlib
