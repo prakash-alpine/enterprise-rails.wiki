@@ -10,8 +10,8 @@ Following are the instructions for getting the enterprise rails blueprint runnin
 
 ### Environment Variables
 
-`export RAILS_HOME=<path to project directory>\n
-export RAILS_ENV=development`
+    export RAILS_HOME=<path to project directory>
+    export RAILS_ENV=development
 
 `export RAILS_PORT=3000`
 
