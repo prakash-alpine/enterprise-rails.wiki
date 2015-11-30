@@ -22,4 +22,8 @@ Following are the instructions for getting the enterprise rails blueprint runnin
     export REDIS_PORT=6379
     export MONGODB_HOME=<path to mongoDB install dir>
 
+### Process Architecture
+
+
+
 
