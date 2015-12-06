@@ -23,8 +23,11 @@ Following are the instructions for getting the enterprise rails blueprint runnin
     export MONGODB_HOME=<path to mongoDB install dir>
 
 ### Process Architecture
-
 [[images/entrprise_rails_localhost.png]]
 
-
+*** STEPS
+1. Checkout code from https://github.com/prakash-alpine/enterprise-rails.git
+2. Add environment variables to your .bash_profile file
+3. Open a new terminal window and make sure the environment variables are set correctly
+4. 
 
