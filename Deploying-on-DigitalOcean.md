@@ -44,11 +44,25 @@ It automatically creates hosts, installs Docker on them, then configures the doc
 A “machine” is the combination of a Docker host and a configured client. 
 Instructions for installing ```docker-machine``` are at https://docs.docker.com/machine/
 
-Are you still with me? I understand if you are lost in this new "Docker" world. It will take some time to get used to these new terminology and concepts. 
-But once you see it in action, it will blow you away. Trust me.
-
 #### Create a docker machine for DigitalOcean
 
+In order to create docker machine for DigitalOcean, you will need to create a personal access token under “Apps & API” in your DigitalOcean account home page.
+ 
+ [[images/entrprise_rails_localhost.png]]
+ 
+Once you have the access token, run following command:
+ 
+```docker-machine -D create --driver digitalocean --digitalocean-access-token <access token> <machine name>```
+
+#### Configure docker-machine environment
+After creating a docker-machine, open a new terminal session and type following command"
+
+```eval "$(docker-machine env <machine name)" ```
+
+This will output a set of environment variables that will be used by docker CLI command to access and manage Docker host on DigitalOcean. 
+
+Are you still with me? I understand if you are lost. It will take some time to get used to these new terminology and concepts. 
+But once you see it in action, it will blow you away. Trust me.
 
 
 ### Container Architecture
@@ -66,16 +80,43 @@ The most interesting aspect of docker technology is that in can run multiple con
 Of course, you can scale the container infrastructure to distribute the load across the layers in a production environment.
 
 ### Building the Docker image
-In order to deploy the application on a Docker host, you first need to build the docker image. The docker image 
+In order to deploy the application on a Docker host, you first need to build the docker image for the application. The docker image 
  is built by specifying the instructions (steps) in a docker file. The ERB template for generating the dockerfile 
  for the application is located in the root directory. You can see it here on Github:  https://github.com/prakash-alpine/enterprise-rails/blob/master/Dockerfile.erb
  
-1. STEP:1 Set up the environment variables
-    Edit the 
- 
+1. Open a terminal session and change directory to the installation root. 
+2. Set up the environment variables
+    Open the docker_DO.sh in your favorite editor and change the values of the environment variables per to your local settings.
+3. Generate the docker file by running following command.
 
-### Dockerfile
-The Dockerfile contains the instructions for building the image for enterprise-rails application. 
+    ```erb Dockerfile.erb > Dockerfile```
+    
+4. Build the docker image.
+
+    ```docker-compose build ```
+    
+    This will build the all docker images needed to run the application as specified in the docker-compose.yml file.
+     
+ 5. Run the application
+ 
+    ```docker-compose up```
+    
+    This will start all the containers as specified in the docker-compose.yml file.  The first-time, it will take longer as 
+    it has to download the images for the containers from a central DockerHub registry. Next time, it will used the cached 
+    images and will be much faster.
+    
+6. Time to see your application in action
+
+    From your browser visit ```http://<docker-machine IP address>>``` and you should see the Welcome page with 
+    instructions on how to use the application. 
+     
+ 
+You now have a complex application consisting of 6 machines (containers) all deployed with a single command. 
+When you compare this to other virtualization/deployment technologies such as Capistrano, VirtualBox, AWS, etc.,
+you will be surprised to see how easy, simple and fast it is to use Docker for your agile development projects.
+
+Thats it folks !!!
+
 
 
 
