@@ -1,5 +1,16 @@
 
 
+
+## Coding Convention
+
+### [rails_best_practices](https://github.com/railsbp/rails_best_practices) 
+
+rails_best_practices is code metric tool that analyzes rails code to check against rails recommended coding guidelines and best practices.
+It is an excellent tool during development to prevent performance and security related issues early in the product life cycle.
+ 
+* http://rails-bestpractices.com
+* http://railsbp.com
+
 ## Static Code Analysis
 
 
@@ -52,6 +63,14 @@ For more information on Code Climate see https://codeclimate.com/
 
 
   
+### Resources
+Following are selected websites, blog posts, etc. that are highly recommended for writing clean and efficient ruby+rails code.
+
+1. https://github.com/bbatsov/rails-style-guide
+2. https://github.com/bbatsov/ruby-style-guide
+3. http://rails-bestpractices.com/
+4. https://infinum.co/the-capsized-eight/articles/top-8-tools-for-ruby-on-rails-code-optimization-and-cleanup
+
 
 
 
