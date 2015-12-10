@@ -8,20 +8,23 @@ the development, testing and deployment of SaaS applications using [Docker Conta
 To learn more about DigitalOcean, visit http://digitalocean.com
  
 Docker Container is an open-source project that offers lightweight, fast and secure alternative to virtualization
- technologies such as VirtualBox, xxxx, xxxx. You can learn more about Docker at http://www.docker.com
+ technologies such as VirtualBox, xxxx, xxxx. If have not yet drank the Docker cool-aid, I highly recommend it.
+ It will blow you away. Trust me.
+ 
+ You can learn more about Docker at http://www.docker.com
 
 ## Before You Start
 
 Before you start with this exercise:
  
-1. You have successfully downloaded and got the enterprise-rails framework up an running in your local environment. 
+1. You have successfully downloaded and got the enterprise-rails framework up and running in your local environment. 
    If not, please see [Getting Started with Enterprise-Rails]. 
 2. You are familiar with basic concepts of Docker Container technology. If not, there are excellent resources 
    available on the Web to learn about this hot technology. See the reference section below for selected websites/articles to learn
    about Docker Container technology.
 3. You know how to work with Linux/MacOS operating system using command line interface.
 4. You have an account set up on DigitalOcean. If not, please head over to http://www.digitalocean.com
-   You need to configure at one Droplet with Ubuntu 14.x, 512 of RAM and 10 GB disk space. 
+   You need to configure at least one Droplet with Ubuntu 14.x, 512 of RAM and 10 GB disk space. 
    
 OK, Now let us get started.
 
@@ -30,12 +33,9 @@ You will need a docker client in order to run the docker CLI command.
 Instructions for installing docker client are at http://docs.docker.com/engine/installation/
 
 #### Install docker-compose on your local machine
-We will be using docker-compose for assembling and deploying our application using collection of pre-built images (micro-services).
+We will be using docker-compose for assembling and deploying our application using a collection of pre-built docker images.
 You will need to install docker-compose in order to run docker-compose CLI commands.
 Instructions for installing docker-compose are at http://docs.docker.com/compose/install/
-
-NOTE: If you are not familiar with ```docker``` and ```docker-compose``` now is a good time learn about it. See the reference section below for selected websites/articles to
-learn about ```docker``` and ```docker-compose```.
 
 #### Install docker-machine on your local machine
 We will be using ```docker-machine``` to configure and manage our cloud infrastructure.
@@ -44,11 +44,15 @@ It automatically creates hosts, installs Docker on them, then configures the doc
 A “machine” is the combination of a Docker host and a configured client. 
 Instructions for installing ```docker-machine``` are at https://docs.docker.com/machine/
 
+
+NOTE: If you are not familiar with ```docker``` , ```docker-compose``` and ```docker-machine``` now is a good time learn about it. See the reference section below for selected websites/articles to
+learn about these technologies.
+
 #### Create a docker machine for DigitalOcean
 
 In order to create docker machine for DigitalOcean, you will need to create a personal access token under “Apps & API” in your DigitalOcean account home page.
  
- [[images/entrprise_rails_localhost.png]]
+ [[images/application_and_api.png]]
  
 Once you have the access token, run following command:
  
