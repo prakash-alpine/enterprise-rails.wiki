@@ -15,7 +15,7 @@ responsible for writing custom scripts (Capistrano, Shell/Python, AWS CLI, etc.)
 and releases of your product. Some cloud hosting services such as Heroku provide easy "push button"  
 tools to deploy and manage your applications in a production environment.
 
-Recently, [Docker Containers]](http://www.docker.com) technology is challenging the traditional SaaS deployment 
+Recently, [Docker Containers](http://www.docker.com) technology is challenging the traditional SaaS deployment 
 and delivery methods by offering a light-weignt, faster and cheaper alternative of managing the application
 life cycles from development->test->deployment.
 

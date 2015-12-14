@@ -62,6 +62,7 @@ The "executable" emphasizes the fact that the architecture can be tested/verifie
 - Fully integrated ready-to-use sample application
 
 
+<!---
 ### What is Enterprise Application?
 
 Several characteristics distinguishes Enterprise Application from desktop and SaaS applications. Enterprise applications are
@@ -86,6 +87,8 @@ And for that reason, they require different solutions.
 
 This open-source projects aims to address these concerns by implementing them using best practices and thoughtfully researched and tested
 gems/libraries and components. 
+
+--->
 
 
 

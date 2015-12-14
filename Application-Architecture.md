@@ -48,12 +48,49 @@ this documents.
 
 
 #### Authentication
+Any SaaS application requires to authenticate its users. Most common authentication methods 
+include username/password, authentication via social media applications (Facebook, Google, Twitter, LinekedIn, etc.),
+Authentication using OAuth/OpenId protocols, etc.
+
+SaaS Rails framework has built-in these common authentication patterns in a component based on a popular Devise engine. 
+Sample application code is provided for you to configure/customize it for your application.
+ 
+Please see the code on GitHub at https://github.com/prakash-alpine/enterprise-rails/tree/master/components/authentication
 
 
 #### Authorization
+Likewise any SaaS application will need a fine-grain control over who can access what feature/data/objects within
+an application. There are numerous solutions ranging from gems like CanCan and Pundit to SaaS solutions such as
+[Okta](http://www.okta.com) to implement access control in your application.
 
+SaaS Rails framework has built-in a complete authorization component that allows you to configure the access
+control in your application down to the database row (ActiveRecord object) level. Using the accompanied 
+admin console, you can define roles, groups, objects, scopes & permissions for your application. You can also
+integrate this component with an external LDAP based authorization system.
+
+Following is a database schema of the authorization component:
+
+[[images/authrization_database.png]]
+ 
 
 #### Data Security
+Due to the public and shared nature of SaaS application, data security is of paramount importance. 
+In today's environment where data theft is so commonplace, protecting customes' PII (Personally 
+Identifialbe Informatio) must be a top priority for any SaaS application.
+
+##### Securing data at rest
+Any sensitive/private data about customers (credit card numbers, email addresses, phone numbers, SSN, birhdays, etc.)
+must be stored using strong encryption mechanism that gaurntees the integrity and saftey of customer data in
+the event of theft. This applies to data stored on disk (files), databases and in memory (cache). 
+
+There are two primary methods of encrypting data at-rest. 
+
+###### Symmetric Encryption
+
+###### Assymetric Encryption
+
+##### Securing data in fligt
+
 
 
 #### Job Scheduling
