@@ -39,7 +39,7 @@
 
 ### Process Architecture
 
-[[images/entrprise_rails_localhost.png]]
+[[images/enterprise_rails_localhost.png]]
 
 
 

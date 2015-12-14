@@ -73,7 +73,7 @@ But once you see it in action, it will blow you away. Trust me.
 
 We will be deploying the application using 5 containers as shown below
 
-[[images/entrprise_rails_localhost.png]]
+[[images/enterprise_rails_localhost.png]]
 
 
 In the simplest use-case all of these containers will be deployed on a single instance (Droplet in case of DigitalOcean). 
