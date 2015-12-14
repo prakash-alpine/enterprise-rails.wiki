@@ -19,9 +19,10 @@ system or application functionality, are self-contained and provide clear separa
 architecture. There are several benefits of using a component based architecture:
 
 
-1. xxx
-2. xxx
-3. ...
+1. Higher productivity through parallel development
+2. Faster iterations due to less inter-dependent code modules
+3. Better quality by having a highly cohesive code structure
+4. More comprehensible and maintainable code base
 
 Ruby-On-Rails has long been using the component architecture in form of gems, plugins and engines. A typical Rails
 application uses a fair amount of reusable gems and plugins. But most application developer do not think of 
@@ -70,43 +71,61 @@ integrate this component with an external LDAP based authorization system.
 
 Following is a database schema of the authorization component:
 
-[[images/authrization_database.png]]
+[[images/authorization_database.png]]
  
 
 #### Data Security
 Due to the public and shared nature of SaaS application, data security is of paramount importance. 
-In today's environment where data theft is so commonplace, protecting customes' PII (Personally 
-Identifialbe Informatio) must be a top priority for any SaaS application.
+In today's environment where data theft is a daily occurrence, protecting customers' PII (Personally 
+Identifialbe Information) must be a top priority for any SaaS application.
 
 ##### Securing data at rest
 Any sensitive/private data about customers (credit card numbers, email addresses, phone numbers, SSN, birhdays, etc.)
-must be stored using strong encryption mechanism that gaurntees the integrity and saftey of customer data in
-the event of theft. This applies to data stored on disk (files), databases and in memory (cache). 
+must be stored using strong encryption mechanism that guarantees the integrity and safety of customer data in
+the event of theft. This applies to data stored on disk (files), database tables and in memory (cache). 
 
 There are two primary methods of encrypting data at-rest. 
 
 ###### Symmetric Encryption
 
+
 ###### Assymetric Encryption
 
-##### Securing data in fligt
 
+##### Securing data in flight
 
 
 #### Job Scheduling
+Most SaaS applications need to run background (asynchronous) tasks such as indexing search, backup data, 
+send email reminders, etc. There are many solutions to pick from (open-source as well as commercial). 
 
+SaaS Rails has a built-in solution for job scheduling based on a popular Sidekiq gem integrated with 
+Clockwork for easy configuration and Redis for performance and scalability.
 
 #### Queuing
+Queuing provides a way of scheduling the background tasks based various criteria such as priority, time of
+delivery, retries, etc.  
 
+SaaS Rails framework has integrated queuing solution that allows developers to easily configure and implement 
+any kind of tasks that require delayed execution.
 
 #### Search Engine
+Search is an integral part of any SaaS application. Allowing users to quickly search for
+contextual information within your application can greatly improve the usability. You also need to ensure 
+that your search solution complies with the security and privacy requirements. 
 
-
-#### Workflow Manager
-
+SaaS Rails framework comes with an integrated solution for search based on Apache's Solr search engine. 
+It allows you to easily configure search indexes and query parameters for active record objects. It 
+is also integrated with an optional caching component to improve the search performance.  
 
 #### Administration
+SaaS applications need to have tools for the configuration, operation, administration and management to ensure high availability,
+performance, reliability and security of applications and data. 
 
+SaaS Rails framework intends to provide a full-fledged administration console to administer and manage 
+all aspects of SaaS platform.
+
+Stay tuned.
 
 #### Logging & Auditing
 
