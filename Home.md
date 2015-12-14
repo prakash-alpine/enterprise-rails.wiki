@@ -37,7 +37,8 @@ service, role based authorization, a search engine, content management, caching,
 In the spirit of keeping things DRY, we search through the gem repositories, blogs, GitHub projects to find reusable gems, libraries 
 and code to meet our architectural specifications. Like any large open-source project, Rails has a very large developer community 
 and an eco-system consisting of open-source developers, gems/libraries, tools, blog posts, etc. and plethora of commercially available 
-tools, services and XXXX to help build your application.
+tools, services and XXXX to help build your application. Weeding through these vast pool of resources and picking the right gems/libraries, 
+tools is a daunting task. 
  
 What if is there an alternative to reuse a pre-built architecture that has been fully integrated, tested and ready for deployment on day one!
 Why should every start-up repeat the process of building the core architecture from scratch?  
