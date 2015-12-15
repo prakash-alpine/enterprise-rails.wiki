@@ -19,11 +19,19 @@ However, if you are considering Ruby-On-Rails for your next project, you have co
 
 ### DISCLAIMER
 
-This open-source project is not for a Rails newbie. It is assumed that you are intimately familiar with Ruby programming language
-and Rails framework. And you have basic understanding of DevOps in general and Docker Container technology in particular.
+This open-source project is not for a Rails newbie. It is assumed that you are intimately 
+familiar with Ruby programming language and Rails framework. And you have basic understanding of 
+DevOps in general and Docker Container technology in particular.
 
+Much like Rails, this is a highly opinionated framework. It prescribes to a set of software philosophies, 
+best practices and selected open-source components that are customized and loosely integrated to create
+an executable and testable architecture. Primary goal of this project is to give you a jump start for 
+your SaaS application by avoiding to repeat the common tasks of building an architecture and related 
+services. It is my hope that using this framework will save you a lot of time and resources that you can
+focus on building your application.
+ 
 
-### Can Ruby/Rails be used for building large scale SaaS applications?
+### A reusable, executable architecture for Rails based SaaS application
 
 
 One of the core principle of Ruby On Rails is DRY, an acronym for Don't Repeat Yourself. The idea behind it is simple: whenever possible, 
