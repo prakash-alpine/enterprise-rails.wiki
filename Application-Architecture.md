@@ -47,6 +47,7 @@ this documents.
 
 ### System Components
 
+Following system components come packaged with SaaS-Rails framework.
 
 #### Authentication
 Any SaaS application requires to authenticate its users. Most common authentication methods 
@@ -68,10 +69,6 @@ SaaS Rails framework has built-in a complete authorization component that allows
 control in your application down to the database row (ActiveRecord object) level. Using the accompanied 
 admin console, you can define roles, groups, objects, scopes & permissions for your application. You can also
 integrate this component with an external LDAP based authorization system.
-
-Following is a database schema of the authorization component:
-
-[[images/authorization_database.png]]
  
 
 #### Data Security
@@ -84,16 +81,24 @@ Any sensitive/private data about customers (credit card numbers, email addresses
 must be stored using strong encryption mechanism that guarantees the integrity and safety of customer data in
 the event of theft. This applies to data stored on disk (files), database tables and in memory (cache). 
 
-There are two primary methods of encrypting data at-rest. 
+There are two basic techniques for encrypting information: symmetric encryption (also called secret key encryption) and asymmetric encryption (also called public key encryption.)
 
 ###### Symmetric Encryption
+Symmetric encryption uses the identical key to both encrypt and decrypt the data.  
+Symmetric key algorithms are much faster computationally than asymmetric algorithms as the 
+encryption process is less complicated.  The length of the key size is critical for the strength 
+of the security.  NIST has recommendations on how long a key should be– in general, 160-512 bits.   
 
+SaaS-Rails comes packaged with symmetric encryption using a industry standard [symmetric-encryption](https://github.com/rocketjob/symmetric-encryption) gem.   
 
 ###### Assymetric Encryption
+Asymmetric encryption uses two related keys (public and private) for data encryption and decryption, 
+and takes away the security risk of key sharing.  The private key is never exposed.  
+A message that is encrypted by using the public key can only be decrypted by applying 
+the same algorithm and using the matching private key.   Likewise, a message that is 
+encrypted by using the private key can only be decrypted by using the matching public key.
 
-
-##### Securing data in flight
-
+We plan to support asymmetric encryption in near future.
 
 #### Job Scheduling
 Most SaaS applications need to run background (asynchronous) tasks such as indexing search, backup data, 
@@ -122,12 +127,24 @@ is also integrated with an optional caching component to improve the search perf
 SaaS applications need to have tools for the configuration, operation, administration and management to ensure high availability,
 performance, reliability and security of applications and data. 
 
-SaaS Rails framework intends to provide a full-fledged administration console to administer and manage 
+SaaS-Rails framework intends to provide a full-fledged administration console to administer and manage 
 all aspects of SaaS platform.
 
 Stay tuned.
 
 #### Logging & Auditing
+In a public/shared SaaS environment, it is of utmost importance that you keep track of user and system 
+activities with proper logging and auditing. Having a well thought out logging/auditing allows you to 
+analyze the log data for performance, application/feature usage trends, security analysis and more.
+ 
+SaaS-Rails framework provides an enhanced logging/auditing features above and beyond basic rails logs:
+
+1. Standardized log format suitable of downstream analysis by xxxx, xxxx 
+2. Automatic rolling log files
+3. Automatic archiving of log files
+4. Automatic cleanup of log files
+
+
 
 
 
