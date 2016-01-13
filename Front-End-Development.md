@@ -70,3 +70,21 @@ To see yur Ionic server configuration
 To See cofiguration options
 
 ```ionic help config```
+
+#### Using Push Notifications with Ionic Application
+
+Install phonegap push notifications plugin
+
+```sudo ionic plugin add phonegap-plugin-push```
+
+
+#### Deploying application on Ionic Server
+
+Install ionic plugin for deploy
+
+``` sudo ionic plugin add ionic-plugin-deploy```
+
+Add Ionic server platform web client
+
+```ionic add ionic-platform-web-client```
+
